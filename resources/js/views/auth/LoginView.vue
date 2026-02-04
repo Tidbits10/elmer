@@ -1,9 +1,9 @@
 <template>
-    <div class="min-h-screen flex items-center justify-center bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+    <div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500">
         <div class="max-w-md w-full space-y-8">
             <div class="text-center">
-                <h1 class="text-3xl font-bold text-indigo-600">ExpenseTracker</h1>
-                <h2 class="mt-6 text-2xl font-semibold text-gray-900">Sign in to your account</h2>
+                <h1 class="text-3xl font-bold text-white">ExpenseTracker</h1>
+                <h2 class="mt-6 text-2xl font-semibold text-white">Sign in to your account</h2>
             </div>
             <AppCard>
                 <form @submit.prevent="handleLogin" class="space-y-4">
